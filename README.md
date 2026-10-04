@@ -79,7 +79,7 @@ Wazuh SIEM, Kibana, OpenSearch, Ubuntu Server, Windows 10 Pro, VirtualBox, Sysmo
 
 Alerts were visible on the SIEM dashboard with timestamp, affected asset, and user interaction details.
 
-📸 Screenshots
+[📸 Screenshots](https://github.com/lodidannie/Enterprise-Security-Wazuh/blob/main/Wazuh%20Dashboard.png)
 
 ## Add the following screenshots in /screenshots directory and embed here:
 ✔️ Wazuh dashboard
